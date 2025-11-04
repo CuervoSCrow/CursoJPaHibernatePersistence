@@ -13,15 +13,15 @@ public class Empleado {
     private Integer codigo;
     private String nombre;
     private LocalDate fechaNac;
-    private int experiencia;
+    private double salario;
 
     public Empleado(){}
 
-    public Empleado(Integer codigo, String nombre, LocalDate fechaNac, int experiencia) {
+    public Empleado(Integer codigo, String nombre, LocalDate fechaNac, double salario) {
         this.codigo = codigo;
         this.nombre = nombre;
         this.fechaNac = fechaNac;
-        this.experiencia = experiencia;
+        this.salario = salario;
     }
 
     public Integer getCodigo() {
@@ -48,12 +48,12 @@ public class Empleado {
         this.fechaNac = fechaNac;
     }
 
-    public int getExperiencia() {
-        return experiencia;
+    public double getSalario() {
+        return salario;
     }
 
-    public void setExperiencia(int experiencia) {
-        this.experiencia = experiencia;
+    public void setSalario(double experiencia) {
+        this.salario = experiencia;
     }
 
     @Override
@@ -62,7 +62,7 @@ public class Empleado {
                 "codigo=" + codigo +
                 ", nombre='" + nombre + '\'' +
                 ", fechaNac=" + fechaNac +
-                ", experiencia=" + experiencia +
+                ", Salario=" + salario +
                 '}';
     }
 }
