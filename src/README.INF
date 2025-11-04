@@ -1,0 +1,11 @@
+Algunas anotaciones de las entidades
+
+@Table : permite definir la tabla, el esquema y las restricciones.
+@Id: define la clave primaria de una entidad.
+@GeneratedValue: define la estrategia de generacion de clave primaria.
+@NaturalId: define una clave natural.
+@Basic: anotacion por defecto delos atributos de una entidad.
+@Column: Permite definir la columna de una tabla.
+@Transient: permite definir atributos de la clase que no se deben persistir.
+@Formula: perite calcular el valor a partir de otras columnas.
+@Temporal: Indica como tratar atributos de tipo Date Calendar.
