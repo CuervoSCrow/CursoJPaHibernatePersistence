@@ -17,4 +17,6 @@ Tercer Estrategia:
 
 Cuarta Estrategia:
 
- @GeneratedValue(strategy = GenerationType.AUTO)
+ @GeneratedValue(strategy =
+
+ Hasta aqui es el video 4
