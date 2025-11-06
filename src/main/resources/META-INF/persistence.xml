@@ -10,8 +10,10 @@
         <!--        Definir el Proveedor de Persistencia-->
         <provider>org.hibernate.jpa.HibernatePersistenceProvider</provider>
         <!--        Lista de Entidades Manejadas        -->
-        <class>org.example.video_4.model.Empleado</class>
-        <class>org.example.video_4.model.Direccion</class>
+        <class>org.example.video_5.model.Empleado</class>
+        <class>org.example.video_5.model.Direccion</class>
+        <class>org.example.video_5.model.LineaFactura1</class>
+        <class>org.example.video_5.model.LineaFactura2</class>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
 
         <!--        Database  Properties       -->

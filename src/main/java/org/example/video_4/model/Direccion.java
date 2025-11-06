@@ -31,8 +31,8 @@ public class Direccion {
     private String pais;
 
     public Direccion(String pais, String ciudad, String direccion) {
-        this.pais = pais;
-        this.ciudad = ciudad;
         this.direccion = direccion;
+        this.ciudad = ciudad;
+        this.pais = pais;
     }
 }

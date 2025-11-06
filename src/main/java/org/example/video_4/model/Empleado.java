@@ -29,7 +29,7 @@ import java.time.Period;
 public class Empleado {
     @Id
     //Primera Estrategia========================================================
-//    @GeneratedValue(strategy = GenerationType.IDENTITY)
+    @GeneratedValue(strategy = GenerationType.IDENTITY)
 //      Segunda Estrategia =====================================================
 //    @SequenceGenerator(name="secuencia_empleado",
 //            sequenceName = "empleado_secuencia",
@@ -40,7 +40,7 @@ public class Empleado {
 //    @TableGenerator(name = "empleado_seq",table = "tabla_secuencias")
 //    @GeneratedValue(strategy = GenerationType.TABLE, generator = "empleado_seq")
 //    Cuarta Estrategia =========================================================
-    @GeneratedValue(strategy = GenerationType.AUTO)
+//    @GeneratedValue(strategy = GenerationType.AUTO)
     private Integer codigo;
 
     @Column(name="nombres",
