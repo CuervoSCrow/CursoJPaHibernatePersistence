@@ -1,4 +1,4 @@
-package org.example.video_7.Entity.Bidireccional;
+package org.example.video_7_entidades_uno_a_uno.Entity.Bidireccional;
 
 import jakarta.persistence.*;
 import lombok.Getter;

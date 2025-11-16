@@ -14,14 +14,14 @@
         <class>org.example.video_6.model.Direccion</class>
         <class>org.example.video_6.model.LineaFactura1</class>
         <class>org.example.video_6.model.LineaFactura2</class>
-        <class>org.example.video_7.Entity.Unidireccional.SocioEntity</class>
-        <class>org.example.video_7.Entity.Unidireccional.TargetaSocioEntity</class>
-        <class>org.example.video_7.Entity.Unidireccional1_2.SocioEntity_2</class>
-        <class>org.example.video_7.Entity.Unidireccional1_2.TargetaSocioEntity_2</class>
-        <class>org.example.video_7.Entity.Bidireccional.TargetaSocioEntityBidi</class>
-        <class>org.example.video_7.Entity.Bidireccional.SocioEntityBidi</class>
-        <class>org.example.video_7.Entity.MismaId.TargetaSocioEntityMismaId</class>
-        <class>org.example.video_7.Entity.MismaId.SocioEntityMismaId</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Unidireccional.SocioEntity</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Unidireccional.TargetaSocioEntity</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Unidireccional1_2.SocioEntity_2</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Unidireccional1_2.TargetaSocioEntity_2</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Bidireccional.TargetaSocioEntityBidi</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.Bidireccional.SocioEntityBidi</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.MismaId.TargetaSocioEntityMismaId</class>
+        <class>org.example.video_7_entidades_uno_a_uno.Entity.MismaId.SocioEntityMismaId</class>
         <exclude-unlisted-classes>true</exclude-unlisted-classes>
 
         <!--        Database  Properties       -->

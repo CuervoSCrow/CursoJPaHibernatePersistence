@@ -1,68 +1,57 @@
-package org.example.video_7;
+package org.example.video_7_entidades_uno_a_uno;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.Persistence;
-import org.example.video_7.Entity.Unidireccional1_2.SocioEntity_2;
-import org.example.video_7.Entity.Unidireccional1_2.TargetaSocioEntity_2;
+import org.example.video_7_entidades_uno_a_uno.Entity.MismaId.SocioEntityMismaId;
+import org.example.video_7_entidades_uno_a_uno.Entity.MismaId.TargetaSocioEntityMismaId;
 
 import java.time.LocalDate;
 import java.time.Month;
 import java.util.HashMap;
 import java.util.Map;
 
-public class MainVideo7_2_Unidireccional {
+public class MainVideo7_4_MismaId {
 
     public static void main(String[] args) {
         Map<String,String> properties = new HashMap<>();
-        properties.put("hibernate.show_sql","true");
-        EntityManager em = null;
+        properties.put("hibernate.sql_show","true");
+        EntityManager em= null;
         EntityManagerFactory emf = null;
         try{
-//            Crea el EntityManagerFactory
+//            Creamos el EntityManagerFactory
             emf = Persistence.createEntityManagerFactory(
                     "lab-persistence-unit",
                     properties);
-//            Crea el EntityManager
+//            Creamos el EntityManager
             em = emf.createEntityManager();
-
 //            Realiza las operaciones de Transaccion
             em.getTransaction().begin();
 
-//             Parte 2 Unidireccional
-//            En esta parte 2 direccional puede haber varios socios sin targetas
-//            Pero no varias tergetas sin socio.
-            SocioEntity_2 socio = new SocioEntity_2(
-                    "Ulises Vidal",
+            SocioEntityMismaId socio = new SocioEntityMismaId(
+                    "Pedro Fernandez",
                     "12345678",
-                    LocalDate.of(2000, Month.APRIL,20));
+                    LocalDate.of(1983, Month.NOVEMBER,18));
 
-            TargetaSocioEntity_2 targeta1 = new TargetaSocioEntity_2(
-                    "ABCD-111-222-333",
+            TargetaSocioEntityMismaId targeta1 = new TargetaSocioEntityMismaId(
+                    "ABCD-123-123-123",
                     socio);
             em.persist(socio);
             em.persist(targeta1);
 
-            SocioEntity_2 socio2 = new SocioEntity_2(
-                    "Luis Garcia",
-                    "12345679",
-                    LocalDate.of(2001,Month.JUNE,24));
-            em.persist(socio2);
-
             em.getTransaction().commit();
-
         }catch(Exception e){
-            if(em!=null &&em.getTransaction().isActive()){
+            if(em!=null && em.getTransaction().isActive()){
                 em.getTransaction().rollback();
                 System.out.println("==== Transaccion revertida por error ====");
             }
             e.printStackTrace();
         }finally {
 //            Cerrar los recursos adecuadamente
-            if (em != null && em.isOpen()) {
+            if(em!=null && em.isOpen()){
                 em.close();
             }
-            if (emf != null && emf.isOpen()) {
+            if(emf!=null && emf.isOpen()){
                 emf.close();
             }
         }

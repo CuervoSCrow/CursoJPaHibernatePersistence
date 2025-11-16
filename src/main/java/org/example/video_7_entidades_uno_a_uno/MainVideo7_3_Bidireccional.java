@@ -1,10 +1,10 @@
-package org.example.video_7;
+package org.example.video_7_entidades_uno_a_uno;
 
 import jakarta.persistence.EntityManager;
 import jakarta.persistence.EntityManagerFactory;
 import jakarta.persistence.Persistence;
-import org.example.video_7.Entity.Bidireccional.SocioEntityBidi;
-import org.example.video_7.Entity.Bidireccional.TargetaSocioEntityBidi;
+import org.example.video_7_entidades_uno_a_uno.Entity.Bidireccional.SocioEntityBidi;
+import org.example.video_7_entidades_uno_a_uno.Entity.Bidireccional.TargetaSocioEntityBidi;
 
 import java.time.LocalDate;
 import java.time.Month;

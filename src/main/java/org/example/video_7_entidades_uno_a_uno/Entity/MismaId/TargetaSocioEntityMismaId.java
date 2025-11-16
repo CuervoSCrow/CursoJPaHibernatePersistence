@@ -1,4 +1,4 @@
-package org.example.video_7.Entity.Unidireccional;
+package org.example.video_7_entidades_uno_a_uno.Entity.MismaId;
 
 import jakarta.persistence.*;
 import lombok.Getter;
@@ -8,14 +8,13 @@ import lombok.Setter;
 import java.time.LocalDate;
 
 @Entity
-@Table(name="targetas_socios")
+@Table(name = "targetas_socios_misma_id")
 @Getter
 @Setter
 @NoArgsConstructor
-public class TargetaSocioEntity {
+public class TargetaSocioEntityMismaId {
 
     @Id
-    @GeneratedValue(strategy = GenerationType.SEQUENCE)
     private Integer id;
 
     @Column(name = "numero",nullable = false,length = 20,unique = true)
@@ -27,16 +26,20 @@ public class TargetaSocioEntity {
     @Column(name = "fecha_expiracion",nullable = false)
     private LocalDate fechaExpiracion;
 
-    @Column(name="activa",nullable = false)
+    @Column(name = "activa",nullable = false)
     private boolean activa;
 
-//    @OneToOne(optional = false)
-//    TargetaSocioEntity targetaSocioEntity;
+    @OneToOne(optional = false)
+    @MapsId
+    private SocioEntityMismaId socio;
 
-    public TargetaSocioEntity(String numero) {
+    public TargetaSocioEntityMismaId(
+            String numero,
+            SocioEntityMismaId socio) {
         this.numero = numero;
         this.miembroDesde = LocalDate.now();
-        this.fechaExpiracion = LocalDate.now().plusYears(3);
-        this.activa = true;
+        this.fechaExpiracion=LocalDate.now().plusYears(3);
+        this.activa=true;
+        this.socio = socio;
     }
 }
